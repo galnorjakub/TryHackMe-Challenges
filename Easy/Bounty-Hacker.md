@@ -1,4 +1,4 @@
-Bounty-Hunter
+Bounty-Hacker
 Cybersecurity CTF challenge
 
 Tools used: Kali Linux, Nmap, Gobuster, FTP, Hydra, SSH
