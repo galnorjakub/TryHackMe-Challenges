@@ -1,5 +1,5 @@
 Dev Diaries
-Cybersecurity OSINT/CTF challenge
+Cybersecurity OSINT challenge
 
 Tools used: Internet Browser, GitHub
 
